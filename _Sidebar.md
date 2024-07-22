@@ -1,0 +1,1 @@
+![genai](https://github.com/KV510/Genai/blob/main/genai.jpg)
